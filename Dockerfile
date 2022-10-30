@@ -1,4 +1,4 @@
-FROM node
+FROM arm64v8/node
 
 # Create app directory
 WORKDIR /usr/src/app
